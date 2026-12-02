@@ -1,0 +1,68 @@
+body {
+  background-color: #111; /* Dark theme looks best for movies */
+  color: white;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+
+.app-container {
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* THIS IS THE GRID WE JUST LEARNED */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  background: #222;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05); /* Pops out slightly when you hover */
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 4px;
+  height: auto;
+}
+
+.movie-card h3 {
+  font-size: 1rem;
+  margin: 10px 0 5px 0;
+}
+
+.movie-card p {
+  color: #fbbf24; /* Gold star color */
+  margin: 0;
+}
+.search-bar {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  padding: 12px 20px;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  background: #333;
+  color: white;
+}
+
+.search-bar::placeholder {
+  color: #888;
+}
